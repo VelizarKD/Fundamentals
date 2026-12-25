@@ -7,11 +7,12 @@ public class E04_CaesarCipher {
         Scanner scanner = new Scanner(System.in);
 
         String decryptedText = scanner.nextLine();
-        String encryptedText = "";
+        StringBuilder encryptedText = new StringBuilder();
+
 
         for (char symbol : decryptedText.toCharArray()) {
             char encryptedSymbol = (char)(symbol + 3);
-            encryptedText += encryptedSymbol;
+            encryptedText.append(encryptedSymbol);
         }
 
         System.out.println(encryptedText);
